@@ -111,7 +111,7 @@ export default function Docs() {
     <DocLayout
       label="Docs"
       title={`How ${SITE.brand.name} works`}
-      summary={<p>Limit buys, take-profits and stop-losses for any Montra coin. Orders wait on-chain and anyone can fill a ready one for its bounty.</p>}
+      summary={<p>Recurring buys of any Montra coin. Plans run on a schedule through the coin&apos;s own pool, and anyone can run a due buy for its bounty.</p>}
       sections={sections}
     />
   );
