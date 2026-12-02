@@ -14,7 +14,7 @@ export const SITE = {
     drip: "0x9d9534Eee39233c7ce0E8b77a763e52A667698F3" as `0x${string}` | "",
     feeVault: "0xFd263140B27535B46cb6Fe792625bbb39c62d678" as `0x${string}` | "",
     /** The $DRIP token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0xf68b183480c6f87d4a1d8b6dbd144162a91410dd" as `0x${string}` | "",
   },
   /** Block Drip was deployed at. */
   deployBlock: 15566435,
