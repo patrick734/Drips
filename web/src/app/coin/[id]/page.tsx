@@ -5,7 +5,7 @@ import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { SITE } from "@/config/site";
 
-export const metadata: Metadata = { title: `Swap · ${SITE.brand.name}` };
+export const metadata: Metadata = { title: `Plans · ${SITE.brand.name}` };
 
 export default async function Page({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
