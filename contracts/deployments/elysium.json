@@ -1,0 +1,10 @@
+{
+  "chainId": 99901,
+  "deployBlock": 15566435,
+  "owner": "0xf5A0A9c1c88F56CA52A731107017ffcD0C038799",
+  "treasury": "0xf5A0A9c1c88F56CA52A731107017ffcD0C038799",
+  "DripFeeVault": "0xFd263140B27535B46cb6Fe792625bbb39c62d678",
+  "Drip": "0x9d9534Eee39233c7ce0E8b77a763e52A667698F3",
+  "feeBps": 25,
+  "creatorShareBps": 5000
+}
